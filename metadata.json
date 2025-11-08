@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Crypto Analyst Suite",
+  "description": "An advanced financial analysis tool that leverages multiple Gemini models. It provides DexScreener chart analysis, automated Bitcoin price reports with AI-generated imagery, a 'Thinking Mode' for complex financial queries, and a low-latency chat for quick insights.",
+  "requestFramePermissions": []
+}
